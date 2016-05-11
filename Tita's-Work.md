@@ -1,1 +1,3 @@
 To be added...
+
+Include link to Tita's original script and capstone paper, as well as screen shots of the output.
