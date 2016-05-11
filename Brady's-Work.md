@@ -16,5 +16,8 @@ The classification of the points depended on what pixel they overlay. If a point
 This was done for every scene for a total of 900 points. Then the attribute table for all three sets of points was copied into google sheets, along with the NDVI, EVI, and SAVI pixel values that every point overlayed. The resulting google sheet was used for statistical evaluation to determine the best NDVI threshold to use in our MTR classification script. 
 
 
+
+
+
 2. Separation and rasterization of Campagna's classification areas
 3. Exporting classification images from our MTR classification script
