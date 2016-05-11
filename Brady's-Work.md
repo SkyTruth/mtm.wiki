@@ -5,11 +5,11 @@ Three areas were identified with mining activity from Tita’s Mountain-Top Remo
 			
 The three greenest pixel composites were then loaded into QGIS, along with the 3 sets of 300 points each that were randomly generated (using the “Random Points…” function in QGIS) over each of these mining areas. The result appears as: 
 
-Figure 1. The 300 randomly generated points labeled “Alpha” overlaying the greenest pixel composite (SceneII, which corresponds to Alpha points) for the year 1984. The greenest pixel composite is a Red, Green, Blue composite._ 
+![](https://drive.google.com/open?id=0B8jjk9fbm6tBdm9iZnVVTm9VOGM)Figure 1. The 300 randomly generated points labeled “Alpha” overlaying the greenest pixel composite (SceneII, which corresponds to Alpha points) for the year 1984. The greenest pixel composite is a Red, Green, Blue composite._ 
 			
 Once the imagery and blank points are loaded into QGIS, “toggle editing” was selected for whatever set of points that were displayed (in this case it would be Alpha). Then the attribute table was opened, which has the fields: X, Y (coordinates), ID, and Class. Class is blank and the one which was edited. Next, a person zoomed in on every point and determined if it was overlaying a pixel with active mining (1) or no active mining (0). To ensure accurate classification, the NDVI of that scene was also imported, which appears as: 
 
-Figure 2. The points (Alpha) being classified overlaying an NDVI of Scene II. NDVIs have pixel values between -1 and 1, so they display as 1 band images._
+![](https://drive.google.com/open?id=0B8jjk9fbm6tBMl84N2NtS0JiUFE)Figure 2. The points (Alpha) being classified overlaying an NDVI of Scene II. NDVIs have pixel values between -1 and 1, so they display as 1 band images._
 				
 The classification of the points depended on what pixel they overlay. If a point was over a bright white pixel in the greenest pixel composite, then it was classified as active mining but non-active mining otherwise. To ensure accuracy, the points were also compared over the NDVI. If a point overlay a very dark or black pixel in the NDVI then it was classified as active mining and non-mining otherwise. 
 				
