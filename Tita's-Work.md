@@ -1,5 +1,8 @@
 To be added...
 
+Tita's Capstone Paper can be found:
+[MTR/historical-analysis-1976-2005/methodology.pdf](https://github.com/SkyTruth/MTR/blob/master/historical-analysis-1976-2005/methodology.pdf)
+
 Include link to Tita's original script and capstone paper, as well as screen shots of the output.
 
 ## Tita's EE Script:
