@@ -1,5 +1,8 @@
 ## In progress --> Page Needs Additional Info
 
+
+
+# Point Classification 
 Three areas were identified with mining activity from Tita’s Mountain-Top Removal study. Tita’s Scene Extraction script was used to create greenest pixel composites, NDVIs, EVIs, and SAVIs for each mining area scene. The script creates the greenest pixel composites by collecting imagery of that area for the specified year, conducts an NDVI, and takes the highest NDVI value for each pixel and composites all those pixels into one image. This ensures that the resulting image has the best contrast between the greenest possible pixels (representing healthy vegetation) and any mining area. 
 			
 The three greenest pixel composites were then loaded into QGIS, along with the 3 sets of 300 points each that were randomly generated (using the “Random Points…” function in QGIS) over each of these mining areas. The result appears as: 
