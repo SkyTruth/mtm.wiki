@@ -5,7 +5,7 @@ Three areas were identified with mining activity from Tita’s Mountain-Top Remo
 			
 The three greenest pixel composites were then loaded into QGIS, along with the 3 sets of 300 points each that were randomly generated (using the “Random Points…” function in QGIS) over each of these mining areas. The result appears as: 
 
-_Figure 1. The 300 randomly generated points labeled “Alpha” overlaying the greenest pixel composite (SceneII, which corresponds to Alpha points) for the year 1984. The greenest pixel composite is a Red, Green, Blue composite._ 
+_Figure 1. The 300 randomly generated points labeled “Alpha” overlaying the greenest pixel composite (SceneII, which corresponds to Alpha points) for the year 1984. It is a Red, Green, Blue composite._ 
 			
 Once the imagery and blank points are loaded into QGIS, “toggle editing” was selected for whatever set of points that were displayed (in this case it would be Alpha). Then the attribute table was opened, which has the fields: X, Y (coordinates), ID, and Class. Class is blank and the one which was edited. Next, a person zoomed in on every point and determined if it was overlaying a pixel with active mining (1) or no active mining (0). To ensure accurate classification, the NDVI of that scene was also imported, which appears as: 
 
