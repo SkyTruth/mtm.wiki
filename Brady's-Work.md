@@ -17,8 +17,16 @@ This was done for every scene for a total of 900 points. Then the attribute tabl
 
 (Screenshots are located @ Brady's Screenshots in Issues)
 
+# Exporting NDVI classifications from Earth Engine
 
 
 
-2. Separation and rasterization of Campagna's classification areas
-3. Exporting classification images from our MTR classification script
+# Campagna Study Comparison
+
+
+
+
+
+
+
+
