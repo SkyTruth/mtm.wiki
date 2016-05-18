@@ -27,8 +27,9 @@ However, where Tita's script separated the imagery into 4 quadrants and assigned
 # Campagna Study Comparison
 The classification imagery then had to be compared to David Campagna's vector files tracing mining sites in 2005, 1995, and 1985. First they had to be rasterized. Next, the Campagna rasters were subtracted from our classification imagery. The result had pixels with a value of 1 where we classified active mining and David Campagna did not. And if pixels had a value of -1 then that's where Campagna classified and we did not. And of course 0 meant both classified active mining. 
 
+However, 1985 presented a problem. The imagery exported from our classification script seemed to have a large strip that were not collected from that area. The strips had many pixels with low NDVI values so they skewed our classifications. The exported 1985 imagery literally appeared with a rectangular strip of supposed active mining sites and did not fit the surrounding landscape at all. 
 
-
+I wanted to better determine what the strip was, so I downloaded RGB imagery of that area from 1985. The imagery had the same strip, and it again appeared to not match the surrounding landscape. There were also several bright white areas which could possibly be bare earth, so that's probably why it skewed our classification. But we still needed to compare 1985 imagery because that's the only year Campagna did (not 1984 or 1986). Next I tried to clip that strip out of the 1985 imagery and cut the same area where the strip is from 1984 imagery. Then I tried to paste the 2 clipped rasters together to obtain mostly 1985 imagery with a little 1984. However, this prove difficult because the clips changed the surrounding imagery to pixels with only a value of 0. So, the final solution was to clip the half of the 1985 imagery without the strip, clip the same area from the Campagna 1985 imagery, and simply do the subtraction between the two clipped images. 
 
 
 
