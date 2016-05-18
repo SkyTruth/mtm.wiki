@@ -20,7 +20,7 @@ This was done for every scene for a total of 900 points. Then the attribute tabl
 # Exporting NDVI classifications from Earth Engine
 After various statistics, we determined the best NDVI threshold (0.51) to classify active mining sites across Appalachia. This script did this classification for several years, including 2005, 1995, and 1985. We wanted to export imagery with our classification to compare with a similar study. So we used coding similar to Tita's script. 
 
-Where Tita's script separated the imagery into 4 quadrants and assigned them to jsonCord variables, we kept the study area in one big image and assigned it to one jsonCord variable. We could do this because the resulting imagery was very small (about 1-5 MB) And the crs and crs_transform variable coding was the same. 
+Where Tita's script separated the imagery into 4 quadrants and assigned them to jsonCord variables, we kept the study area in one big image and assigned it to one jsonCord variable. We could do this because the resulting imagery was very small (about 1-5 MB). 
 
 # Campagna Study Comparison
 The classification imagery then had to be compared to David Campagna's vector files tracing mining sites in 2005, 1995, and 1985. First they had to be rasterized. Next, the Campagna rasters were subtracted from our classification imagery. The result had pixels with a value of 1 where we classified active mining and David Campagna did not. And if pixels had a value of -1 then that's where Campagna classified and we did not. And of course 0 meant both classified active mining. 
