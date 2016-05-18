@@ -18,9 +18,9 @@ This was done for every scene for a total of 900 points. Then the attribute tabl
 (Screenshots are located @ Brady's Screenshots in Issues)
 
 # Exporting NDVI classifications from Earth Engine
-After various statistics, we determined the best NDVI threshold (0.51) to classify active mining sites across Appalachia. This script did this classification for several years, including 2005, 1995, and 1985. We wanted to export imagery with our classification to compare with a similar study. So we used coding similar to coding from Tita's script. 
+After various statistics, we determined the best NDVI threshold (0.51) to classify active mining sites across Appalachia. This script did this classification for several years, including 2005, 1995, and 1985. We wanted to export imagery with our classification to compare with a similar study. So we used coding similar to Tita's script. 
 
-Our classification script created a greenest pixel composite over the course of one year, then used that composite to create an NDVI. Then the script classified active mining where NDVI was below our determined threshold and our mask (to mask out roads, pavement, or anything that could be mistaken for mining) wasn't covering. In earth engine, the mask draws polygons in different colors for different years over mining sites. 
+Our classification script created a greenest pixel composite over the course of one year, then used that composite to create an NDVI. Then the script classified active mining where NDVI was below our determined threshold and our mask (to mask out roads, pavement, or anything that could be mistaken for mining) wasn't covering. In earth engine, the script colors mining sites with different colors for different years.
 
 However, where Tita's script separated the imagery into 4 quadrants and assigned them to jsonCord variables, we kept the study area in one big image and assigned it to one jsonCord variable. We could do this because the resulting imagery was very small (about 1-5 MB) And the crs and crs_transform variable coding was the same. 
 
