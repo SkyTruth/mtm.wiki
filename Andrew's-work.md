@@ -1,5 +1,7 @@
 ## Tasseled cap classification
 
+[https://code.earthengine.google.com/49d2c45820477c89e3fe7b530d1e4896](https://code.earthengine.google.com/49d2c45820477c89e3fe7b530d1e4896)
+
 While the 0.51 NDVI threshold seems to be delivering good accuracy, I was curious about the potential for the tasseled cap manipulation to supplement this NDVI threshold (not replace, since NDVI is easily-defensible and well-understood.) The tasseled cap manipulation transforms the input band data by matrix-multiplying the bands by a defined, sensor-specific matrix. The result is a six-band image; three of the bands don't really describe any information and can be ignored. The other three bands describe "greenness", "brightness", and "wetness", so that in each band low values are pixels without those characteristics and high values are pixels exemplifying those characteristics. The tasseled cap algorithm is specifically designed for Landsat imagery and can be applied from LS 1 - LS 8.
 
 My idea was to run the tasseled cap algorithm on an input greenest-pixel image to derive the three bands. Then, a set range for each band would help identify mine areas. Pixels falling within the respective ranges for each of the three bands would be considered mining. In other words, a mined pixel would fall into a certain range of greenness values, a different range of brightness values, and a different range of wetness values. Note that this requires specific ranges for each sensor, but that the ranges don't change for different years of images coming from the same sensor.
