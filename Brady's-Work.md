@@ -17,6 +17,12 @@ This was done for every scene for a total of 900 points. Then the attribute tabl
 
 (Screenshots are located @ Brady's Screenshots in Issues)
 
+### Early (1970's) Landsat 1-3 Classification
+
+After Andrew provided us with a script that manually assembles greenest pixel composites(but only viewable in false color, band combination: 7,3,2) and NDVI ratios. However, there are several problems to viewing old landsat composites, such as lower resolution (60m pixel size compared to 30m currently) and Google Earth Engine may not have enough annual scenes to compile quality annual composites. However, I tried downloading 2-year composites, which did appear better quality than a 1-year composites. After downloading 3-year then 4-year composites, I decided the 4-year composite looked the best and easiest to classify (consisting of years 1972-1975). **This may need to be replicated in our script. We may need to display classified mining sites for year 1972-1975 when using landsat 1.** However, after correcting for a lack of landsat 1 scenes, I used the false color greenest pixel composites and NDVI's normally by overlaying our designated points, and classifying them as either non-mining (0) or mining (1). 
+
+**We may need to derive different sets of points for these early years. These point sets (Alpha, Bravo, Charlie, Control) were derived around already known mining sites (for sometime in the mid 80's? or 90's?). These classifications will need to be examined to determine if there were even mining sites.***
+
 # Exporting NDVI classifications from Earth Engine
 After various statistics, we determined the best NDVI threshold (0.51) to classify active mining sites across Appalachia. This script did this classification for several years, including 2005, 1995, and 1985. We wanted to export imagery with our classification to compare with a similar study. So we used coding similar to Tita's script. 
 
