@@ -11,11 +11,9 @@ Once the imagery and blank points are loaded into QGIS, “toggle editing” was
 
 _Figure 2. The points (Alpha) being classified overlaying an NDVI of Scene II. NDVIs have pixel values between -1 and 1, so they display as 1 band images._
 				
-The classification of the points depended on what pixel they overlay. If a point was over a bright white pixel in the greenest pixel composite, then it was classified as active mining but non-active mining otherwise. To ensure accuracy, the points were also compared over the NDVI. If a point overlay a very dark or black pixel in the NDVI then it was classified as active mining and non-mining otherwise. 
+The classification of the points depended on what pixel they overlay. If a point was over a bright white pixel in the greenest pixel [composite](https://drive.google.com/a/skytruth.org/file/d/0B8jjk9fbm6tBVXVHc3FGcXBfUGM/view?usp=sharing), then it was classified as active mining but non-active mining otherwise. To ensure accuracy, the points were also compared over the [NDVI](https://drive.google.com/a/skytruth.org/file/d/0B8jjk9fbm6tBNzhsR3pNQ0NSdUU/view?usp=sharing). If a point overlay a very dark or black pixel in the NDVI then it was classified as active mining and non-mining otherwise. 
 				
-This was done for every scene for a total of 900 points. Then the attribute table for all three sets of points was copied into google sheets, along with the NDVI, EVI, and SAVI pixel values that every point overlayed. The resulting google sheet was used for statistical evaluation to determine the best NDVI threshold to use in our MTR classification script. 
-
-(Screenshots are located @ Brady's Screenshots in Issues)
+This was done for every scene for a total of 900 points. Then the attribute table for all three sets of points was copied into google sheets, along with the NDVI, EVI, and SAVI pixel values that every point overlayed. The resulting [google sheet](https://docs.google.com/a/skytruth.org/spreadsheets/d/1BYu0naaI5Y4bF3icg1RWyxgTp1NyGzBMJ4syNY65nXQ/edit?usp=sharing) was used for statistical evaluation to determine the best NDVI threshold to use in our MTR classification script. 
 
 ### Early (1970's) Landsat 1-3 Classification
 
