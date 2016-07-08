@@ -2,6 +2,16 @@
 
 
 ### **FIPS Codes** 
+
+Counties for the study area were selected using the following criteria, as provided by Appalachian Voices:
+> Are (1) within the "Central Appalachia" region as defined by the Appalachian Regional Commission 
+>  - AND
+> - (2a) Have reported surface coal production in at least one year since 1983
+>  - AND / OR
+> - (2b) Have abandoned mine land sites in OSMRE's Abandoned Mine Land Inventory System (AMLIS)
+
+See [#55](https://github.com/SkyTruth/MTR/issues/55).
+
 Here are the 74 counties’ FIPS codes.
 
 | Kentucky | Tennessee | Virginia | West Virginia |
