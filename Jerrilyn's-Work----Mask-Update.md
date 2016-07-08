@@ -45,8 +45,11 @@ Here are the 74 counties’ FIPS codes.
 
 > **Hot Tip:** for multiple counties in a row, select the first code then use shift-click to select the last code in the list. Also, watch out for Norton city: it is small.
 
-![](https://drive.google.com/a/skytruth.org/file/d/0ByjSOOGMRVf5SXdrWUxBZ2Z3Z0k/view?usp=sharing)
+
 Study Area
+
+![](http://skytruth.org/wordpress/wp-content/uploads/2016/07/study-area.jpg)
+
 
 ###**Mask Data Acquisition**
 
@@ -93,8 +96,9 @@ Save the layer and project to WGS84, Pseudo Mercator (3857).
 
 > **Hot Tip from Kevin:** These buffers take a long time. Try this script: pip install fio #then fio buffer [file to be buffered] [file created] --distance 60 --buf-crs EPSG:3857 --jobs 4 [use all cores].
 
-![](https://drive.google.com/open?id=0ByjSOOGMRVf5Y0xiVHhMMGZXelE)
-Here is the fully merged buffer for the 2015 study area. 
+Here is the fully merged buffer for the 2015 study area:
+![](http://skytruth.org/wordpress/wp-content/uploads/2016/07/buffer.jpg)
+ 
 
 ###**Rasterize**
     Rasterize the merged buffer at 15m x 15m resolution. 
