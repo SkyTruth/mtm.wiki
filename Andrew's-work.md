@@ -40,3 +40,18 @@ I am only involved on this project through November at the latest, so my goal at
 One PhD student told me this idea she has heard from her professor: "Write the abstract and make all the figures first, then write the rest of the paper." This makes sure that we are all agreed upon what to discuss in the paper, and makes the figures guide the paper. This should be relatively easy to accomplish since so much of our paper will be figure-based.
 
 Most of our figures may be in supplemental material or might be online; i.e., we can only have a few static maps/charts for the actual paper. Nevertheless, those figures in the actual paper are very important since most people may not seek out a website or the supplemental material. So, we should be sure to spend some time working on those in-paper figures.
+
+**Pricing**
+
+Based off our discussion on Thursday, July 14, we are now interested in publishing in either _PLOS ONE_, _Environmental Science & Technology_ (via the open access route), or _Environmental Science & Technology Letters_ (also via the open-access route.) Here is how these compare (also included _PeerJ_ and _Remote Sensing of Enviroment_'s open access, for comparison):
+* _PLOS ONE_: $1495; no page/figure limit
+
+* _Environmental Science & Technology_ (Research Article): Need to publish in full (subscription) journal first (can't determine that price), and then an extra $3000 for immediate availability or $1500 for availability after 12 months; 7000 word limit (figures count toward that); extra $1000 if we want to put a Creative Commons license on it
+
+* _Environmental Science & Technology Letters_ (Letter): see pricing information above; 3000 word limit (figures count toward that)
+
+* _Remote Sensing of Environment_: $3800; unknown word count
+
+* _PeerJ_: $695; unknown word count
+
+So in sum, while it might be nice to go the formalized journal route, that's definitely going to cost much more than open access. That being said, if we wanted to go the formal route, perhaps submitting in _RSE_ might be better due to its lower cost.
