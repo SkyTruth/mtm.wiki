@@ -41,7 +41,7 @@ One PhD student told me this idea she has heard from her professor: "Write the a
 
 Most of our figures may be in supplemental material or might be online; i.e., we can only have a few static maps/charts for the actual paper. Nevertheless, those figures in the actual paper are very important since most people may not seek out a website or the supplemental material. So, we should be sure to spend some time working on those in-paper figures.
 
-**Pricing** <id="Pricing">
+**Pricing** <span id="Pricing"></span>
 
 Based off our discussion on Thursday, July 14, we are now interested in publishing in either _PLOS ONE_, _Environmental Science & Technology_ (via the open access route), or _Environmental Science & Technology Letters_ (also via the open-access route.) Here is how these compare (also included _PeerJ_ and _Remote Sensing of Enviroment_'s open access, for comparison):
 * _PLOS ONE_: $1495; no page/figure limit
